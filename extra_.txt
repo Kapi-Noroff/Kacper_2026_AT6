@@ -1,0 +1,2 @@
+The User Input Validator checks whether the values entered are integers 
+and returns back the ones that were.
